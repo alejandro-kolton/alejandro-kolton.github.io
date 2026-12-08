@@ -181,3 +181,10 @@ ul.timeline + dl.info { margin-top: 1rem; }
   .text-photo figure { width: 60%; max-width: 220px; align-self: center; }
   .text-photo figure.landscape { width: 100%; max-width: 420px; }
 }
+
+/* Novedad destacada en "Recent": agregar class="highlight" al <li> */
+ul.news li.highlight {
+  background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent);
+  border-radius: 6px; padding: .7rem .9rem; margin: .4rem 0 1rem;
+}
+ul.news li.highlight .tag { border-color: var(--accent); color: var(--accent); }
